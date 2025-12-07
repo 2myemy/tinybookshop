@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popular Online Bookshops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Prata&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+      <a href="index.html" class="logo">Tiny Bookshop</a>
+
+      <input class="side-menu" type="checkbox" id="side-menu" />
+      <label class="hamb" for="side-menu"><span class="hamb-line"></span></label>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li><a href="bookshop.html">Bookshops</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1 class="title-main">Some Online Bookshops</h1>
+      <section id="bookshops">
+        <h3 class="subtitle">Let's explore some online bookstores</h3>
+
+        <!-- Animated grid for bookshops -->
+        <div class="animated-grid" role="region" aria-label="List of online bookshops">
+          <div class="grid-item" tabindex="0">
+            <a href="https://www.thriftbooks.com/" target="_blank">Thriftbooks</a>
+          </div>
+          <div class="grid-item" tabindex="0">
+            <a href="https://bookshop.org/" target="_blank">Bookshop.org</a>
+          </div>
+          <div class="grid-item" tabindex="0">
+            <a href="https://bookoutlet.com/" target="_blank">Bookoutlet</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="index.html" class="return-btn">Return Home</a>
+      <a href="#top" class="return-top">Return to top</a>
+    </footer>
+  </body>
+</html>
