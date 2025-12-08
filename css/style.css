@@ -81,6 +81,7 @@ nav {
   display: flex;
   flex-direction: column;
   align-items: center;
+  list-style: none;
 }
 
 .menu li { width: 100%; }
